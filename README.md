@@ -1,34 +1,39 @@
-![Datoso](https://github.com/laromicas/datoso/blob/master/bearlogo.png)
+![Datoso](https://github.com/laromicas/datoso/blob/master/bearlogo.png?raw=true)
 
 # Datoso Seed TDC
 
-Datoso is a WIP Python command line tool to download and organize your Dat Roms.
-As today the tool supports dat-omatic, redump, and translated-english dats.
-It merges all the dats in a tree folder structure thought to use with Emulators rather than dats.
-The dat file format must be compatible with [ROMVault](https://www.romvault.com/).
+[Datoso](https://github.com/laromicas/datoso) is a Python command line tool that downloads DAT files and organizes
+them into a [ROMVault](https://www.romvault.com/)-compatible DatRoot.
+This seed adds the [Total DOS Collection](http://www.totaldoscollection.org/) DATs.
 
-Total DOS Collection (TDC) is a project to collect and preserve all DOS games ever released.
+## What it fetches
+
+The Total DOS Collection is a curated archive of every DOS and bootable game made for the IBM PC and compatibles,
+including every unique revision of commercial, shareware and freeware games. The seed downloads its daily DAT
+(`tdc_daily_paths.zip`, DOSCenter format) and organizes it into
+`Computer/IBM/PC and Compatibles/Total DOS Collection/`. It has no options of its own.
 
 ## Installation
 
-Datoso requires python 3.11+.
+Requires Python 3.11+. Use pip (a virtual environment is recommended):
 
-Use pip (recommended to use a virtual environment):
-
-``` bash
-# Install datoso TDC
-pip install datoso_seed_tdc
-
+```bash
+pip install datoso-seed-tdc
+pip install "datoso[tdc]"   # same, through datoso's extras
 ```
 
 ## Usage
 
-Check [Datoso](https://github.com/laromicas/datoso) for usage.
+```bash
+datoso tdc --fetch --process   # or -f -p
+datoso tdc -h                  # every option
+```
 
+See [Datoso](https://github.com/laromicas/datoso) for configuration and the other commands.
 
 ## TODO
 
--   Tests
+- Tests
 
 ## Contributing
 
