@@ -1,4 +1,5 @@
 """Fetch and download DAT files."""
+import logging
 import zipfile
 from datetime import datetime
 from pathlib import Path
@@ -10,13 +11,15 @@ from datoso.helpers.download import DownloadProgress, downloader
 from datoso.helpers.file_utils import move_path
 from datoso_seed_tdc import __prefix__
 
+logger = logging.getLogger(__name__)
+
 
 def download_dats(folder_helper: Folders) -> None:
     """Download DAT files."""
     href = 'http://www.totaldoscollection.org/nugnugnug/tdc_daily_paths.zip'
     filename = Path(href).name
     local_filename = folder_helper.dats / filename
-    print(f'Downloading {filename}')
+    logger.info('Downloading %s', filename)
     with DownloadProgress() as progress:
         downloader(url=href, destination=local_filename, progress=progress)
 
