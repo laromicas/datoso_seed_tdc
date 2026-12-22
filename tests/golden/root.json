@@ -1,0 +1,56 @@
+{
+ "source": "",
+ "generated": {
+  "datoso": "2.0.0b2",
+  "date": "2026-12-22",
+  "systems_sha1": "151268ec01150452105a4dc24cec9d9b02317983",
+  "settings": {
+   "GENERAL": {
+    "UnionCharacter": "-",
+    "Overwrite": "false"
+   },
+   "PREFIXES": {
+    "Arcade": "Arcade",
+    "Audio": "Other/Audio",
+    "Book": "Other/Book",
+    "Calculator": "Other/Calculator",
+    "Computer": "Computer",
+    "Console": "Consoles",
+    "Handheld": "Consoles",
+    "PDA": "Mobile",
+    "Phone": "Mobile",
+    "Source Code": "Other/Source Code",
+    "Video": "Other/Video",
+    "Mobile": "Mobile",
+    "Manuals": "Other/Manuals",
+    "BIOS Images": "Other/BIOS Images",
+    "Web": "Web",
+    "Flash": "Web"
+   }
+  }
+ },
+ "dats": [
+  {
+   "file": "TDC_daily_paths.dat",
+   "kind": "file",
+   "class": "TdcDat",
+   "header": {
+    "name": "The DOS Collection .dat",
+    "description": "everything we've done so far!",
+    "version": "0.24+",
+    "date": "Monday, December 21, 2026@00:01",
+    "author": "hargle",
+    "homepage": "http://totaldoscollection.org",
+    "comment": "The daily build"
+   },
+   "name": "The DOS Collection .dat",
+   "seed": "tdc",
+   "date": "Monday, December 21, 2026@00:01",
+   "version": null,
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/Total DOS Collection",
+    "target": "Computer/IBM/PC and Compatibles/Total DOS Collection/TDC_daily_paths.dat"
+   }
+  }
+ ]
+}
